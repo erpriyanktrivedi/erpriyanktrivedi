@@ -102,8 +102,12 @@ Designed least-privilege role structures with OIDC service accounts, audit loggi
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erpriyanktrivedi&theme=tokyonight" height="160" />
-  <img src="https://github-profile-trophy.vercel.app/?username=erpriyanktrivedi&theme=tokyonight&no-frame=true&row=1&column=4&margin-w=8" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erpriyanktrivedi&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=erpriyanktrivedi&theme=tokyonight&utcOffset=5.5" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=erpriyanktrivedi&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=4" width="100%" />
 </p>
 
 <p align="center">
